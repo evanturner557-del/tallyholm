@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tallyholm — Self-Hosted Cookieless &amp; Revenue Web Analytics</title>
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="Self-hosted cookieless and revenue web analytics on your own Cloudflare Workers and D1 account." />
+    <meta name="theme-color" content="#0F172A" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <script>
+      try { if (localStorage.getItem('ml_dark') === '1') document.documentElement.classList.add('dark'); } catch (e) {}
+    </script>
+    <style>html.dark { background: #09090b; }</style>
+  </head>
+  <body>
+    <style>
+      @keyframes th-boot-show { to { opacity: 1; } }
+      .th-boot { opacity: 0; animation: th-boot-show 0.3s ease-out 1.5s forwards; }
+    </style>
+    <div id="root">
+      <main class="th-boot" style="max-width: 42rem; margin: 4rem auto; padding: 0 1rem; text-align: center; font-family: system-ui, sans-serif; color: #0F172A">
+        <h1>Tallyholm</h1>
+        <p>Self-hosted cookieless and revenue web analytics on Cloudflare Workers + D1.</p>
+      </main>
+    </div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

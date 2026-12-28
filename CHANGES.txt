@@ -1,0 +1,30 @@
+TALLYHOLM — SUMMARY OF CHANGES FROM UPSTREAM
+
+Upstream project: minilytics (https://github.com/surendrapandar/minilytics)
+Upstream commit:  13f1914 (MIT License, Copyright (c) 2026 surendrapandar)
+Date:             28 December 2026
+
+Changes made for the Tallyholm UK self-deploy kit:
+1. Brand & identity:
+   - Rebranded to Tallyholm with a new SVG tally-bar mark, slate-navy/emerald/amber palette,
+     UK English copy (lang="en-GB"), and updated manifest/metadata.
+   - Removed upstream Minilytics/Surendra Pandar branding, upstream sponsor listings and UTM links,
+     Dodo Payments sponsor checkout URL, upstream marketing screenshots, and the embedded
+     minilytics.app self-tracking script in src/dashboard/index.html.
+   - Removed external Google Fonts request from src/dashboard/index.html so the dashboard loads
+     without third-party font calls.
+2. Privacy & PECR defaults:
+   - Made cookieless mode the default in public/js/script.js (and included data-cookieless in the
+     default HTML/Next.js snippets in Settings and the AI setup prompt).
+   - Opt-in cookie mode (data-cookies or data-cookieless="false") is explicitly labelled as
+     requiring visitor consent under PECR / UK GDPR; removed blanket privacy compliance claims.
+3. Self-deploy hygiene:
+   - Removed the upstream D1 database_id from wrangler.jsonc (replaced with placeholder
+     00000000-0000-0000-0000-000000000000) and renamed Worker/DB defaults to tallyholm.
+   - Dropped "inspired by DataFast" marketing copy and comparison tables while preserving the
+     DataFast / Plausible CSV & ZIP historical importer as a plain factual feature.
+   - Documented customer-own payment keys (Stripe/Polar/Razorpay), verified Cloudflare D1 Free
+     tier limits, and OpenFreeMap / OpenStreetMap tile terms in README.md.
+4. Licensing:
+   - Preserved upstream LICENSE verbatim and added THIRD_PARTY_NOTICES.txt (including the
+     maplibre-gl / Mapbox BSD-3-Clause notices) and this CHANGES.txt.
